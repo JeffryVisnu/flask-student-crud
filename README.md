@@ -23,8 +23,8 @@ Ikuti langkah-langkah di bawah ini untuk menginstal dan menjalankan proyek ini s
 
 1. **Clone repository** (jika diperlukan):
    ```bash
-   git clone https://github.com/JeffryVisnu/python-sqlite.git
-   cd python-sqlite
+   git clone https://github.com/JeffryVisnu/flask-student-crud.git
+   cd flask-student-crud
    ```
 
 2. **Buat virtual environment**:
