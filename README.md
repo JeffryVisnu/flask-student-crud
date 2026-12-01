@@ -1,6 +1,9 @@
+# 🎓 Student Manager (Flask + SQLite)
+
 Proyek ini adalah aplikasi web sederhana yang dibuat dengan Flask dan SQLite.
 
 ## Fitur
+- Login untuk mengakses data.
 - CRUD sederhana untuk entitas `Student`.
 - Templating menggunakan Flask dan Bootstrap.
 - Database menggunakan SQLite.
@@ -20,8 +23,8 @@ Ikuti langkah-langkah di bawah ini untuk menginstal dan menjalankan proyek ini s
 
 1. **Clone repository** (jika diperlukan):
    ```bash
-   git clone <repository-url>
-   cd project_folder
+   git clone https://github.com/JeffryVisnu/python-sqlite.git
+   cd python-sqlite
    ```
 
 2. **Buat virtual environment**:
@@ -53,3 +56,5 @@ Ikuti langkah-langkah di bawah ini untuk menginstal dan menjalankan proyek ini s
 ## Struktur Proyek
 - `app.py`: File utama aplikasi yang berisi logika backend Flask.
 - `templates/`: Folder untuk file HTML yang digunakan dalam aplikasi.
+- `instance/students.db`: File database SQLite.
+- `php/`: Versi PHP dari aplikasi yang sama (perbandingan).
